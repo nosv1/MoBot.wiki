@@ -52,3 +52,7 @@ You can edit an embed by simply editing your previous `say embed` message. You n
 * Given each element needs to start on a new line, it gets difficult putting line breaks in your embeds; to get around this, you can use the character `\n` as a newline symbol. 
   * Example: `^^First Line\nSecond Line`
 * You cannot put spaces in front of a line - discord trims the beginning and end. However, if you copy this symbol `⠀` it'll serve as a special space character which won't be removed. 
+***
+### Permissions Required
+**User Needs:** `Manage Messages`  
+**MoBot Needs:** `Send Messages`
