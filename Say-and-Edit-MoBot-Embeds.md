@@ -34,10 +34,10 @@ Each element should start on a **new line** (except for the color).
 
 **Notes**
 * You can pick and choose which elements you want.
-* If you don't have the picture address you can insert pictures using the edit embed command (see below)
+* If you don't have the picture URL, you can insert pictures using the edit embed command (see below).
 ***
 ### How to Edit an Embed
-You can edit an embed by simply editing your previous `say embed` message. You need to replace `say` with `edit` and include the `message_id` of the new embed after the word `embed` (`@MoBot#0697 edit embed message_id ...`)
+You can edit an embed by simply editing your previous `say embed` message. You need to replace `say` with `edit` and include the `message_id` of the new embed after the word `embed` (`@MoBot#0697 edit embed message_id ...`).
 
 **Examples**
 * Editing the `color`: `@MoBot#0697 edit embed 593862550861512704 #0000ff`  
