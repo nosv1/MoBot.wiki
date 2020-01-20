@@ -8,4 +8,5 @@
     * [Edit Channel Name](https://github.com/nosv1/MoBot/wiki/Edit-Channel-Name)
     * [Set User's Nickname](https://github.com/nosv1/MoBot/wiki/Set-User's-Nickname)
     * [Manage User's Roles](https://github.com/nosv1/MoBot/wiki/Manage-User's-Roles)
+    * [Add Reaction to Message](https://github.com/nosv1/MoBot/wiki/Add-Reaction-to-Message)
 * [Template](https://github.com/nosv1/MoBot/wiki/Template)
