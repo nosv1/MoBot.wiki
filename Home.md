@@ -1,6 +1,6 @@
 * [How to Get Discord IDs](https://github.com/nosv1/MoBot/wiki/How-to-Get-Discord-IDs)
 * **Commands**
-  * [General Use](https://github.com/nosv1/MoBot/wiki/General-Use)
+  * **General Use**
     * [Clear Messages](https://github.com/nosv1/MoBot/wiki/Clear-Messages)
     * [Delete Messages (Chunk Group Deleting)](https://github.com/nosv1/MoBot/wiki/Delete-Messages-(Chunk-Group-Deleting))
     * [Say and Edit MoBot Messages](https://github.com/nosv1/MoBot/wiki/Say-and-Edit-MoBot-Messages)
@@ -9,4 +9,5 @@
     * [Set User's Nickname](https://github.com/nosv1/MoBot/wiki/Set-User's-Nickname)
     * [Manage User's Roles](https://github.com/nosv1/MoBot/wiki/Manage-User's-Roles)
     * [Add Reaction to Message](https://github.com/nosv1/MoBot/wiki/Add-Reaction-to-Message)
+  * **Specific Use**
 * [Template](https://github.com/nosv1/MoBot/wiki/Template)
