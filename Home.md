@@ -2,7 +2,8 @@
 * **Commands**
   * **General Use**
     * [Clear Messages](https://github.com/nosv1/MoBot/wiki/Clear-Messages)
-    * [Delete Messages (Chunk Group Deleting)](https://github.com/nosv1/MoBot/wiki/Delete-Messages-(Chunk-Group-Deleting))
+    * [Delete Messages (Chunk or Group Deleting)
+](https://github.com/nosv1/MoBot/wiki/Delete-Messages-(Chunk-or-Group-Deleting))
     * [Say and Edit MoBot Messages](https://github.com/nosv1/MoBot/wiki/Say-and-Edit-MoBot-Messages)
     * [Say and Edit MoBot Embeds](https://github.com/nosv1/MoBot/wiki/Say-and-Edit-MoBot-Embeds)
     * [Edit Channel Name](https://github.com/nosv1/MoBot/wiki/Edit-Channel-Name)
