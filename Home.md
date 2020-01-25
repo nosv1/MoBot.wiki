@@ -1,4 +1,4 @@
-**THIS WIKI IS A WORK IN PROGRESS**
+# THIS WIKI IS A WORK IN PROGRESS
 
 * [How to Get Discord IDs](https://github.com/nosv1/MoBot/wiki/How-to-Get-Discord-IDs)
 * **Commands**
