@@ -13,4 +13,5 @@
     * [Manage User's Roles](https://github.com/nosv1/MoBot/wiki/Manage-User's-Roles)
     * [Add Reaction to Message](https://github.com/nosv1/MoBot/wiki/Add-Reaction-to-Message)
   * **Specific Use**
+    * [Google Sheets to Discord](https://github.com/nosv1/MoBot/wiki/Google-Sheets-to-Discord)
 * [Template](https://github.com/nosv1/MoBot/wiki/Template)
